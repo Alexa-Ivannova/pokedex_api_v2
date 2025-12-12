@@ -1,0 +1,9 @@
+Flask
+marshmallow
+psycopg2-binary
+SQLAlchemy
+Flask-Migrate
+Alembic
+marshmallow-sqlalchemy
+Flask-JWT-Extended
+python-dotenv
